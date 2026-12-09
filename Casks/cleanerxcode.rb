@@ -1,6 +1,6 @@
 cask "cleanerxcode" do
-  version "1.1.1"
-  sha256 "d0f77b41b1e7a8daaa95c57ffdc05e916ef67830f06c53c8d22060ef86568242"
+  version "1.1.2"
+  sha256 "c1a8bfac67b7bcd06e75218342dd21cb6cd7a423feeffbb42c2d38f3007f89b2"
 
   url "https://cleanerxcode.adrianosouzacosta.com.br/CleanerXcode-#{version}.dmg"
   name "CleanerXcode"
